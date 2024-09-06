@@ -3,7 +3,7 @@
 Arcadia is a web application for a zoo in Britain (France). 
 It allow you to see and manage all information to prepare a visit and to make animal track.
 
-##Parts
+## Parts
 
 There are 2 parts: 
 * front-office (for all visitors)
