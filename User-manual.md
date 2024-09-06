@@ -55,7 +55,7 @@ Click on the cloud icon allows you to moderate the review (publish or unpublish)
 
 * 'Popularité des animaux': Displays a table with all animal firstname and the click account. In the head of column click, you can sort by order ascending or descending.
 
-##Elements
+## Elements
 
 * Button: All buttons are disabled if the form is not valid. All button change on mouse-over.
 * Link: All links change on mouse-over.
