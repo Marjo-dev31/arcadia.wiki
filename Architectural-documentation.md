@@ -11,7 +11,9 @@ This application use Angular 17 and API Express.JS (for know prerequisites go to
 ![image](https://github.com/user-attachments/assets/85b8d7b3-8189-4284-9d75-4d279d5807ef)
 
 
-Note query access to MySQL database or MongoDb database.
+Note:
+- Controllers communicate with query folders and query access to MySQL or MongoDb database.
+- Controllers use response class to initiate a new response
 
 # Interceptors, middlewares and guards
 
