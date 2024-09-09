@@ -4,6 +4,6 @@ This is the official documentation for our website Arcadia.
 
 In this documentation, you would find : 
 
-* user manual for the web application
+* user manual
 * architectural documentation
 * deployement documentation
