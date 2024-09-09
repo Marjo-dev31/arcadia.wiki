@@ -34,10 +34,16 @@ I use Amazon Web Service and S3 (Simple Storage Service) bucket.
 Before to create a bucket, you need to build your Angular application.
 Then I create a bucket and upload dist folder. I enable static web site hosting and add a bucket policy.
 
-Now I create a Cloud Front connected with the S3 bucket to make secure connection with HTTPS protocol.  
+Now I create a Cloud Front connected with the S3 bucket to make secure connection with HTTPS protocol.
+
+See official documentation to create a S3 bucket: https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html  
 
 # Deployment architecture
 
 ![image](https://github.com/user-attachments/assets/8c3598ae-7bb8-4d11-8609-cd4560b31dc5)
 
-# 
+# Maintenance
+For now, I need to manually deploy the application when I push new code on main branch.
+
+# Evolution
+
