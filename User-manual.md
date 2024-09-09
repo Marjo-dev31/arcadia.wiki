@@ -55,15 +55,6 @@ Click on the cloud icon allows you to moderate the review (published or unpublis
 
 * 'Popularité des animaux': Displays a table with all animal first name and the click account. In the head of column click, you can sort by order ascending or descending.
 
-## Elements
-
-* Button: All buttons are disabled if the form is not valid. All button change on mouse-over.
-* Link: All links change on mouse-over.
-* Form: All input in form have an attribute 'required' and some rules to be valid (email pattern, password pattern, ...)
-If there is an error in an input, an alert message is display.
-* Menu: On screen <768 pixels, the menu is replace by a burger-menu. Click on burger-menu displays a list of links to navigate pages.
-* Footer: On all pages, the footer displays address, schedule and a link to 'Contact' page.
-
 ## Roles
 Connected users have different rights depending on their role.
 
@@ -78,6 +69,15 @@ Connected users have different rights depending on their role.
 * Employee:
     - See: 'Services', 'Compte-rendu vétérinaire', 'Compte-rendu employé', 'Modulation des avis'.
     - Rights: Manage (= Create, Read, Update and Delete) employee reports and services; moderation of reviews.
+
+## Elements
+
+* Button: All buttons are disabled if the form is not valid. All button change on mouse-over.
+* Link: All links change on mouse-over.
+* Form: All input in form have an attribute 'required' and some rules to be valid (email pattern, password pattern, ...)
+If there is an error in an input, an alert message is display.
+* Menu: On screen <768 pixels, the menu is replace by a burger-menu. Click on burger-menu displays a list of links to navigate pages.
+* Footer: On all pages, the footer displays address, schedule and a link to 'Contact' page.
 
 
 
