@@ -8,7 +8,8 @@ The route of an HTTP request:
 
 * In back-end:
 
-![image](https://github.com/user-attachments/assets/e968b163-b5cd-437d-bfb6-abf576cf1a31)
+![image](https://github.com/user-attachments/assets/85b8d7b3-8189-4284-9d75-4d279d5807ef)
+
 
 Note query access to Mysql database or MongoDb database.
 
