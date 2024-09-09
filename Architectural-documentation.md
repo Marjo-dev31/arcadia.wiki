@@ -11,8 +11,9 @@ This application use Angular 17 and API Express.JS (for know prerequisites go to
 ![image](https://github.com/user-attachments/assets/85b8d7b3-8189-4284-9d75-4d279d5807ef)
 
 
-Note query access to Mysql database or MongoDb database.
+Note query access to MySQL database or MongoDb database.
 
+# Interceptors, middlewares and guards
 
 There are some interceptors and middlewares to manage the HTTP request.
 There are 2 interceptors: the auth.interceptor to add the token (if exists) to the header of the request and the error.interceptor to redirect to error page if there is an error in the request.
