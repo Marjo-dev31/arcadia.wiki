@@ -9,3 +9,12 @@ The route of an HTTP request:
 * In back-end:
 
 ![image](https://github.com/user-attachments/assets/e968b163-b5cd-437d-bfb6-abf576cf1a31)
+
+Note query access to Mysql database or MongoDb database.
+
+
+There are some interceptors and middlewares to manage the HTTP request.
+There are 2 interceptors: the auth.interceptor to add the token (if exists) to the header of the request and the error.interceptor to redirect to error page if there is an error in the request.
+And there are 4 middlewares: the auth.js take the token in the header of the request and check its validity, the verifyroles.js checks if the role is includes in the allowed roles, the fileupload.js download the file in the folder upload, and send-mail.js send an email to the new user when the administrator create an account.    
+
+Finally, 2 guards exist to allows you to access back-office: the auth.guard to check if a token exists (if not, redirect to connection page) and the role.guard to check if the role have the right to see the section (if not a mention tell you 'Vous n'avez pas accès  à cette section')
