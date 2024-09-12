@@ -47,6 +47,5 @@ For now, I need to manually deploy the application when I push new code on main 
 
 # Evolution
  - Create CI/CD pipeline
- - Upgrade Angular project to Angular 18
- - Optimize queries to optimize performance
+
 
