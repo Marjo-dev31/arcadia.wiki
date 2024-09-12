@@ -46,6 +46,6 @@ See official documentation to create a S3 bucket: https://docs.aws.amazon.com/Am
 For now, I need to manually deploy the application when I push new code on main branch.
 
 # Evolution
- - Create CI/CD pipeline
+ - Create CI/CD pipeline with GitHub actions
 
 
