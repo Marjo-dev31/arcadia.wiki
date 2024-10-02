@@ -23,7 +23,7 @@ I use Amazon Web Services and create an EC2 (Elastic Compute Cloud) service.
 I create an instance, a key pair and a security group.
 I connect to the instance by SSH protocol and the key pair.
 Now I install and update node.js and git; clone the repository Github.
-In backend file, install pm2 and caddy. I create a CaddyFile with EC2 public IP + nip.io to define a proxi sever and a secure connection with HTTPS.
+In backend file, install pm2 and caddy. I create a CaddyFile with 'EC2 public IP + nip.io' to define a proxi server and obtain a secure connection with HTTPS.
 Next start the server with command 'pm2 start src/index.js' and close the terminal.
 I copy the https end-point+nip.io to define the product URL in Angular project. 
 
